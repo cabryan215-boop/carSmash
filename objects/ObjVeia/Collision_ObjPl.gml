@@ -1,0 +1,3 @@
+sprite_index=SprVeiaMorta
+direcaoHorizontal=0
+direcaoVertical=0
