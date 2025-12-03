@@ -1,16 +1,16 @@
-if x >= room_width - 50{
+if x >= room_width - 15{
 	direcaoHorizontal = -1
 }
 
-if x <= 0{
+if x <= 15{
 	direcaoHorizontal = 1
 }
 
-if y >= room_height - 50{
+if y >= room_height - 15{
 	direcaoVertical = -1
 }
 
-if y <= 0{
+if y <= 15{
 	direcaoVertical = 1
 }
 
