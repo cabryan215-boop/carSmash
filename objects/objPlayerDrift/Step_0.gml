@@ -25,10 +25,7 @@ if teclaDireita{
 	image_angle-=velocidadeGiro
 }
 
-if place_meeting(x + propulsao, y, objColisao) 
-	and  place_meeting(x - propulsao, y, objColisao)
-	and  place_meeting(x, y - propulsao, objColisao)
-	and  place_meeting(x, y + propulsao, objColisao){
+if place_meeting(x, y, objColisao) {
 		propulsao = - propulsao
 	
 }
